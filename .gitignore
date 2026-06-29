@@ -8,9 +8,31 @@ Thumbs.db
 *.tmp
 *.bak
 ~$*
+*.log
 
 # Do not publish original academic sources or editable documents with metadata
 *.docx
 *.doc
 originals/
 private/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Raw cybersecurity artifacts that may contain sensitive targets or evidence
+raw/
+scans/
+scan-results/
+nmap-output/
+shodan-exports/
+screenshots/
+captures/
+evidence/
+*.pcap
+*.pcapng
+*.nessus
+*.xml
+*.gnmap
+*.nmap
