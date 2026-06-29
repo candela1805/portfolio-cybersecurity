@@ -9,8 +9,7 @@ Usar Nmap y NSE para identificar servicios, versiones, configuraciones visibles 
 - Kali Linux
 - Nmap
 - NSE Scripts
-- scanme.nmap.org
-- analizame2.nmap.org
+- objetivos de práctica autorizados
 
 ## Qué se hizo
 
