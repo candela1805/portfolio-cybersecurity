@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+~$*
+
+# Do not publish original academic sources or editable documents with metadata
+*.docx
+*.doc
+originals/
+private/
